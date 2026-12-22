@@ -1,0 +1,539 @@
+{
+  "format": 1,
+  "revision": 11,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "eeddff77-a9c2-4704-aa6e-a19d1b63e5a9",
+      "number": "24089",
+      "name": "RINA",
+      "kana": "リナ",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "c59e34d4-743b-45f5-ab67-6bca346a41ed",
+          "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "370e3980-76a0-411e-a0d5-eba29bb03b45",
+          "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "74385990-ceb2-4f80-8043-380ec74597a4",
+          "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "e19708a7-3b50-4483-b8e9-1c348c4a81d4",
+          "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+      "number": "24098",
+      "name": "sunila",
+      "kana": "スニラ",
+      "status": "除籍",
+      "periods": [
+        {
+          "id": "0bc7e700-0d60-4030-8c1c-8230dca77bc2",
+          "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+          "start": "2026-04-01",
+          "end": "2026-11-30"
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "99dade16-5529-41be-bd04-f8120419c396",
+          "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "99c4db7e-9855-4222-be12-5103a34fe804",
+          "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "db9b54af-6f14-40c1-82e9-72edf02d032a",
+          "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "statusDate": "2026-12-01"
+    },
+    {
+      "id": "d0574e76-6d2b-4508-9c87-901c555aca28",
+      "number": "24099",
+      "name": "rammaya",
+      "kana": "ラムマヤ",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "85ecefb6-2366-4d94-808e-435ead07e643",
+          "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "246abd36-e8aa-44a9-bd4f-a65832ec4ac8",
+          "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "c8064c71-87fe-4beb-ae18-416eef4b26c4",
+          "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "2260fbfd-ca49-45a1-9e82-d4e22072d6ea",
+          "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "f30d5189-05d5-49d3-9307-1674f9355aac",
+      "name": "3-1pm",
+      "year": "2026"
+    },
+    {
+      "id": "be624c56-aae2-42d5-b010-050214e1a928",
+      "name": "GURUNG",
+      "year": "2026"
+    },
+    {
+      "id": "09d75538-bbcc-493b-9c8e-facc0c550f2c",
+      "name": "グルん",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+      "code": "ABC123",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "e0145798-f963-4b37-9c51-2ed27a886e28",
+      "code": "RRR444",
+      "name": "network",
+      "start": "2026-04-01",
+      "end": "2026-12-20"
+    },
+    {
+      "id": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+      "code": "GGG666",
+      "name": "web",
+      "start": "2026-04-01",
+      "end": "2026-12-25"
+    }
+  ],
+  "lessons": [],
+  "attendance": {},
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "b602a79b-f863-4251-b855-f00485263389",
+      "time": "2026-12-01T06:40:23.364Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "f30d5189-05d5-49d3-9307-1674f9355aac",
+      "before": null,
+      "after": {
+        "id": "f30d5189-05d5-49d3-9307-1674f9355aac",
+        "name": "3-1pm",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "ca95d191-4678-44f4-8854-3689b2367259",
+      "time": "2026-12-01T06:41:14.772Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "be624c56-aae2-42d5-b010-050214e1a928",
+      "before": null,
+      "after": {
+        "id": "be624c56-aae2-42d5-b010-050214e1a928",
+        "name": "GURUNG",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "fdfa231f-2b6b-4978-ba9f-58b0528e6227",
+      "time": "2026-12-01T06:42:00.487Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "09d75538-bbcc-493b-9c8e-facc0c550f2c",
+      "before": null,
+      "after": {
+        "id": "09d75538-bbcc-493b-9c8e-facc0c550f2c",
+        "name": "グルん",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "07df6bd2-0d5d-447a-9c0e-f4fcf775d8b7",
+      "time": "2026-12-01T06:47:34.746Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+      "before": null,
+      "after": {
+        "id": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+        "code": "ABC123",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "66c7fb10-d815-493f-9b49-868abe4318ab",
+      "time": "2026-12-01T06:49:58.654Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "e0145798-f963-4b37-9c51-2ed27a886e28",
+      "before": null,
+      "after": {
+        "id": "e0145798-f963-4b37-9c51-2ed27a886e28",
+        "code": "RRR444",
+        "name": "excel",
+        "start": "2026-04-01",
+        "end": "2026-12-20"
+      },
+      "reason": ""
+    },
+    {
+      "id": "2428bfb8-01cf-4640-a780-3c9785fe7e41",
+      "time": "2026-12-01T06:50:31.712Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+      "before": null,
+      "after": {
+        "id": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+        "code": "GGG666",
+        "name": "web",
+        "start": "2026-04-01",
+        "end": "2026-12-25"
+      },
+      "reason": ""
+    },
+    {
+      "id": "3cc0822e-e584-489c-944b-5ec61bf89c4a",
+      "time": "2026-12-01T06:52:38.304Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "e0145798-f963-4b37-9c51-2ed27a886e28",
+      "before": {
+        "id": "e0145798-f963-4b37-9c51-2ed27a886e28",
+        "code": "RRR444",
+        "name": "excel",
+        "start": "2026-04-01",
+        "end": "2026-12-20"
+      },
+      "after": {
+        "id": "e0145798-f963-4b37-9c51-2ed27a886e28",
+        "code": "RRR444",
+        "name": "network",
+        "start": "2026-04-01",
+        "end": "2026-12-20"
+      },
+      "reason": "bbbb"
+    },
+    {
+      "id": "83ce3fab-3db3-4b43-b317-bb8a4e459059",
+      "time": "2026-12-01T06:55:12.928Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "eeddff77-a9c2-4704-aa6e-a19d1b63e5a9",
+      "before": null,
+      "after": {
+        "id": "eeddff77-a9c2-4704-aa6e-a19d1b63e5a9",
+        "number": "24089",
+        "name": "RINA",
+        "kana": "リナ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "c59e34d4-743b-45f5-ab67-6bca346a41ed",
+            "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "370e3980-76a0-411e-a0d5-eba29bb03b45",
+            "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "74385990-ceb2-4f80-8043-380ec74597a4",
+            "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "e19708a7-3b50-4483-b8e9-1c348c4a81d4",
+            "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "f9980d66-a0ac-4c99-906e-97d1dd17551c",
+      "time": "2026-12-01T06:56:10.154Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+      "before": null,
+      "after": {
+        "id": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+        "number": "24098",
+        "name": "sunila",
+        "kana": "スニラ",
+        "status": "除籍",
+        "periods": [
+          {
+            "id": "0bc7e700-0d60-4030-8c1c-8230dca77bc2",
+            "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "99dade16-5529-41be-bd04-f8120419c396",
+            "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "99c4db7e-9855-4222-be12-5103a34fe804",
+            "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "db9b54af-6f14-40c1-82e9-72edf02d032a",
+            "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": ""
+    },
+    {
+      "id": "aae79b0c-3384-4e2b-8c71-29227fc5142f",
+      "time": "2026-12-01T06:56:53.480Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "d0574e76-6d2b-4508-9c87-901c555aca28",
+      "before": null,
+      "after": {
+        "id": "d0574e76-6d2b-4508-9c87-901c555aca28",
+        "number": "24099",
+        "name": "rammaya",
+        "kana": "ラムマヤ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "85ecefb6-2366-4d94-808e-435ead07e643",
+            "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "246abd36-e8aa-44a9-bd4f-a65832ec4ac8",
+            "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "c8064c71-87fe-4beb-ae18-416eef4b26c4",
+            "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "2260fbfd-ca49-45a1-9e82-d4e22072d6ea",
+            "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "4b18f4ca-3da4-42d4-868d-0383cda03e90",
+      "time": "2026-12-01T07:00:41.099Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "学生状態",
+      "target": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+      "before": {
+        "id": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+        "number": "24098",
+        "name": "sunila",
+        "kana": "スニラ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "0bc7e700-0d60-4030-8c1c-8230dca77bc2",
+            "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "99dade16-5529-41be-bd04-f8120419c396",
+            "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "99c4db7e-9855-4222-be12-5103a34fe804",
+            "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "db9b54af-6f14-40c1-82e9-72edf02d032a",
+            "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "after": {
+        "id": "e58ab10e-6772-4516-ae13-ac0f1f4b7743",
+        "number": "24098",
+        "name": "sunila",
+        "kana": "スニラ",
+        "status": "除籍",
+        "periods": [
+          {
+            "id": "0bc7e700-0d60-4030-8c1c-8230dca77bc2",
+            "classId": "f30d5189-05d5-49d3-9307-1674f9355aac",
+            "start": "2026-04-01",
+            "end": "2026-11-30"
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "99dade16-5529-41be-bd04-f8120419c396",
+            "subjectId": "bbd92f3d-392b-4bd3-9f59-034ed7b201bd",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "99c4db7e-9855-4222-be12-5103a34fe804",
+            "subjectId": "e0145798-f963-4b37-9c51-2ed27a886e28",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "db9b54af-6f14-40c1-82e9-72edf02d032a",
+            "subjectId": "5b788ac2-6fb8-4205-83e3-266998af95f2",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "statusDate": "2026-12-01"
+      },
+      "reason": "bbbb"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
